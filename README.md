@@ -192,6 +192,6 @@ int main()
 ```
 # OUTPUT:
 <img width="1020" height="780" alt="Screenshot 2026-05-25 083823" src="https://github.com/user-attachments/assets/a0b3f87c-c5e6-4aee-81f3-ccf1fe86053b" />
-## RESULT:
+# RESULT:
 
 The CGPA Calculator was successfully implemented using Flex and Bison. The program correctly accepts grades and credits for multiple semesters, computes Semester GPA, and displays the Final CGPA using a menu-driven interface.
